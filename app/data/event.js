@@ -24,6 +24,7 @@ export const NAV_LINKS = [
 
 export const REG_OPEN_DATE = new Date("2026-12-16T00:00:00+05:30");
 export const REG_CLOSE_DATE = new Date("2026-12-30T23:59:00+05:30");
+export const REGISTRATION_CLOSED = true;
 
 export const QUICK_FACTS = [
   { label: "GRAND FINALE", value: "Revealed soon" },
@@ -34,7 +35,7 @@ export const QUICK_FACTS = [
 
 export const ROUTE_STOPS = [
   { title: "Outreach", date: "17 DEC" },
-  { title: "Registration closes (Extended)", date: "30 DEC" },
+  { title: "Registration closed", date: "30 DEC" },
   { title: "Expert bootcamp", date: "REVEALED SOON" },
   { title: "Proposals close", date: "REVEALED SOON" },
   { title: "Top 20 announced", date: "REVEALED SOON" },
@@ -69,13 +70,13 @@ export const TIMELINE_ITEMS = [
   {
     date: "17 – 30 DEC",
     title: "Announcement & Registration",
-    body: "Event announcement, publicity, student outreach and free registration across campuses (extended till 30 Dec).",
+    body: "Event announcement, publicity, student outreach and free registration across campuses (closed on 30 Dec).",
     side: "left",
   },
   {
     date: "30 DEC",
-    title: "Registration closes (Extended)",
-    body: "Extended final deadline for student teams to complete free registration.",
+    title: "Registration closed",
+    body: "Final deadline reached. Registration for Baton Ignite 2027 is now closed.",
     side: "right",
   },
   {
